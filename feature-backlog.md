@@ -31,3 +31,5 @@ SampleGen: Configure google.protobuf.Timestamp request field #2762
 Allow access to request message via $req in on_success of samples #2759
 
 SampleGen: set Map field defaults on request objects #2624
+
+https://github.com/googleapis/gapic-generator/issues/2600
